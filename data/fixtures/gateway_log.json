@@ -1,0 +1,16 @@
+{
+  "_comment": "Synthetic payment-gateway release log. Local time is CET. The correspondent's same-day processing cutoff is 17:00 CET.",
+  "_cutoff": { "correspondent_same_day_cutoff_local": "17:00", "timezone": "CET", "value_date_rule": "Instructions released after cutoff are processed on the next business day." },
+  "WIR-88231": { "reference": "WIR-88231", "released_at_local": "2026-08-10T09:14:22", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88232": { "reference": "WIR-88232", "released_at_local": "2026-08-10T09:15:03", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88233": { "reference": "WIR-88233", "released_at_local": "2026-08-10T10:02:47", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88234": { "reference": "WIR-88234", "released_at_local": "2026-08-10T10:31:12", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88235": { "reference": "WIR-88235", "released_at_local": "2026-08-10T11:08:55", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88236": { "reference": "WIR-88236", "released_at_local": "2026-08-10T11:44:30", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88237": { "reference": "WIR-88237", "released_at_local": "2026-08-10T17:42:08", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": false, "note": "Released 42 minutes after the correspondent's 17:00 CET same-day cutoff." },
+  "WIR-88238": { "reference": "WIR-88238", "released_at_local": "2026-08-10T12:00:19", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88239": { "reference": "WIR-88239", "released_at_local": "2026-08-10T12:31:40", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88240": { "reference": "WIR-88240", "released_at_local": "2026-08-10T12:32:02", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88241": { "reference": "WIR-88241", "released_at_local": "2026-08-10T13:10:58", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
+  "WIR-88242": { "reference": "WIR-88242", "released_at_local": "2026-08-10T13:12:44", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true }
+}

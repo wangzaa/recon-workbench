@@ -1,0 +1,10 @@
+{
+  "_comment": "Synthetic correspondent fee schedule, Q3 2026. Amounts are what the correspondent is contractually entitled to charge for the period.",
+  "period": "Q3 2026",
+  "lines": [
+    { "code": "CUST-Q", "description": "Quarterly custody charges, Q3 2026", "amount": 341.12, "basis": "Tiered on average assets under custody for the quarter", "billed_in_arrears": true },
+    { "code": "PAY-COMM", "description": "Payment commissions, Q3 2026", "amount": 71.25, "basis": "Per-item commission on outward wires, 15 items at USD 4.75", "billed_in_arrears": true },
+    { "code": "FX-SPRD", "description": "FX spread rebate, Q3 2026", "amount": 0.00, "basis": "No qualifying FX activity in the period", "billed_in_arrears": true }
+  ],
+  "notes": "The correspondent has historically billed custody charges and payment commissions as two separate debits under codes CHG and TRF respectively. Any consolidation of the two into a single debit is a change of practice, not a change of entitlement."
+}

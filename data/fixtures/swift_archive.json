@@ -1,0 +1,15 @@
+{
+  "_comment": "Synthetic SWIFT message archive. One entry per wire reference, listing every MT103 actually transmitted for that reference. If the list has one entry, the bank instructed the payment exactly once.",
+  "WIR-88231": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10001", "sent_at": "2026-08-10T09:14:25Z", "amount": 45200.00 }],
+  "WIR-88232": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10002", "sent_at": "2026-08-10T09:15:06Z", "amount": 18750.00 }],
+  "WIR-88233": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10003", "sent_at": "2026-08-10T10:02:50Z", "amount": 12450.00 }],
+  "WIR-88234": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10004", "sent_at": "2026-08-10T10:31:15Z", "amount": 7420.00 }],
+  "WIR-88235": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10005", "sent_at": "2026-08-10T11:08:58Z", "amount": 8300.00, "note": "This is the only message transmitted for WIR-88235. No repeat, no re-transmission, no cancellation-and-reissue." }],
+  "WIR-88236": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10006", "sent_at": "2026-08-10T11:44:33Z", "amount": 60000.00 }],
+  "WIR-88237": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10007", "sent_at": "2026-08-10T15:42:11Z", "amount": 27500.00 }],
+  "WIR-88238": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10008", "sent_at": "2026-08-10T12:00:22Z", "amount": 33800.00 }],
+  "WIR-88239": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10009", "sent_at": "2026-08-10T12:31:43Z", "amount": 2000.00 }],
+  "WIR-88240": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10010", "sent_at": "2026-08-10T12:32:05Z", "amount": 3500.00 }],
+  "WIR-88241": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10011", "sent_at": "2026-08-10T13:11:01Z", "amount": 19100.00 }],
+  "WIR-88242": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10012", "sent_at": "2026-08-10T13:12:47Z", "amount": 9600.00 }]
+}
