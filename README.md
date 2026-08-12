@@ -33,7 +33,7 @@ bundle with no agents. This is a laptop demo, not a deployable app.
 
 | Component | Status |
 |---|---|
-| `data/internal_ledger.xlsx`, `data/statement_mt940.xlsx` | Real xlsx files, parsed in-browser via SheetJS. Edit them and the run changes. |
+| `data/internal_ledger.xlsx`, `data/statement_mt940.xlsx` | Real xlsx files, 200 rows each, parsed in-browser via SheetJS. Edit them and the run changes. |
 | `src/engine/matcher.js` | Real deterministic code — 5 matching passes, genuinely computed on the uploaded rows. No model involved. |
 | Investigator / Checker / Scribe | Live Anthropic API calls with real tool-use loops. Their system prompts **are** `agents/<name>/SKILL.md`, read from disk per request — edit a spec and the next run behaves differently. |
 | Agent activity / chain of thought | Streamed from the model (`thinking: adaptive`, summarized). Not scripted, not replayed. |
@@ -49,8 +49,8 @@ screen. Nothing is silently substituted.
 ```
 recon-workbench/
 ├── data/
-│   ├── internal_ledger.xlsx      # synthetic ledger (20 rows, 5 seeded issues)
-│   ├── statement_mt940.xlsx      # synthetic correspondent statement
+│   ├── internal_ledger.xlsx      # synthetic ledger (200 rows, 5 seeded issues)
+│   ├── statement_mt940.xlsx      # synthetic correspondent statement (200 lines)
 │   ├── known_issues.log          # persistent memory (append-only, written by Scribe)
 │   └── fixtures/                 # what the agents' tools read
 │       ├── payment_instructions.json
@@ -58,8 +58,7 @@ recon-workbench/
 │       ├── swift_archive.json
 │       ├── fee_schedule.json
 │       └── policy.json
-├── agents/
-│   ├── matcher/SKILL.md          # deterministic engine spec (documentation only)
+├── agents/                       # ONLY real agents: each file is a system prompt
 │   ├── investigator/SKILL.md     # ← used verbatim as the Investigator's system prompt
 │   ├── checker/SKILL.md          # ← used verbatim as the Checker's system prompt
 │   └── scribe/SKILL.md           # ← used verbatim as the Scribe's system prompt
@@ -69,12 +68,15 @@ recon-workbench/
 │   └── tools.js                  # tool definitions + their backends
 ├── src/
 │   ├── engine/matcher.js         # THE deterministic code (5 passes)
+│   ├── engine/README.md          # its spec — documentation, not a prompt
 │   ├── api/agents.js             # browser-side SSE client
 │   ├── api/prompts.js            # the case handed to each agent
 │   ├── data/theme.js             # colours and labels only — no agent behaviour
 │   ├── pages/KnownIssues.jsx     # breadcrumb page reading the log file
 │   └── App.jsx                   # dashboard, sidebar, HITL flow
-└── scripts/reset-log.mjs         # npm run reset-log
+└── scripts/
+    ├── generate-data.mjs      # npm run generate-data — rebuilds both xlsx + fixtures
+    └── reset-log.mjs          # npm run reset-log
 ```
 
 ## Agent tools
@@ -93,13 +95,19 @@ Each agent also has one terminal tool (`submit_finding` / `submit_verdict` /
 The matcher raises these deterministically; what the agents conclude about them is up
 to the agents, and can vary between runs.
 
-1. **BRK amount mismatch** — L004 keyed 12,540.00 against an instruction of 12,450.00
-2. **Ledger-only** — L011 released 17:42, after the correspondent's 17:00 CET cutoff
-3. **Duplicate** — the statement debits WIR-88235 twice against one instruction
-   (funds recall > USD 5,000, so policy 4.1 forces human approval)
-4. **Consolidation** — S015 (5,500.00) = L015 (2,000.00) + L016 (3,500.00)
-5. **Unknown code `NSTD`** — 412.37 = Q3 custody charges 341.12 + commissions 71.25,
-   both on the fee schedule. Candidate for a new standing rule.
+200 ledger entries against 200 statement lines. 195 pairs match exactly on the
+first pass; five groups survive:
+
+1. **Amount mismatch** — L041 keyed 12,540.00 against an instruction of 12,450.00
+2. **Duplicate** — S081 and S082 both debit one instruction (L081); a funds
+   recall over USD 5,000, so policy 4.1 forces human approval
+3. **Consolidation** — S161 (5,500.00) = L161 (2,000.00) + L162 (3,500.00)
+4. **Ledger-only** — L121 released 17:42, after the correspondent's 17:00 CET cutoff
+5. **Unknown code `NSTD`** — S191, 412.37 = Q3 custody charges 341.12 +
+   commissions 71.25, both on the fee schedule. Candidate for a new standing rule.
+
+Regenerate the data with `npm run generate-data`. It is seeded, so it rebuilds
+byte-identically; edit `scripts/generate-data.mjs` to change the mix.
 
 ## Demo tips
 

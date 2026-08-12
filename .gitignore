@@ -4,3 +4,6 @@ dist/
 
 .env
 .env.local
+
+# Sales/training material — deck and script stay local, this repo is public
+docs/

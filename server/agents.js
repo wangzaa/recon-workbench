@@ -17,6 +17,14 @@ import { INVESTIGATOR_TOOLS, CHECKER_TOOLS, SCRIBE_TOOLS, runTool } from "./tool
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MODEL = process.env.ANTHROPIC_MODEL || "claude-opus-5";
+
+/** Thrown when the client disconnects mid-run. Not a failure — nobody is listening. */
+export class AbortedError extends Error {
+  constructor() {
+    super("Run aborted by the client.");
+    this.name = "AbortedError";
+  }
+}
 const MAX_TURNS = 16;
 
 const skill = (name) => fs.readFileSync(path.join(ROOT, "agents", name, "SKILL.md"), "utf8");
@@ -47,7 +55,18 @@ const SUBMIT_FINDING = {
     properties: {
       classification: { type: "string", enum: ["INPUT_ERROR", "TIMING", "DUPLICATE_EXTERNAL", "CONSOLIDATION", "FEES", "UNKNOWN"] },
       confidence: { type: "string", enum: ["high", "medium", "low"] },
-      finding: { type: "string", description: "What actually happened, in plain English, in two or three sentences. A human reviewer reads this cold." },
+      headline: {
+        type: "string",
+        description: "The answer, in one sentence, stated first. What happened and who is at fault — not what you did to find out. A reviewer who reads only this line should already know the outcome.",
+      },
+      key_points: {
+        type: "array",
+        description: "Three or four points that carry the argument, each one sentence, most load-bearing first. Together they should justify the headline without the reader needing the detail below. State conclusions, not activities: 'The instruction archive holds one authorisation for USD 12,450.00' — never 'I checked the instruction archive'.",
+        minItems: 3,
+        maxItems: 4,
+        items: { type: "string" },
+      },
+      finding: { type: "string", description: "Supporting detail beneath the key points: the evidence chain and anything that qualifies the conclusion. Two or three sentences. Do not repeat the headline." },
       proposed_action: { type: "string", description: "The resolution you propose. You never book anything — this is a proposal." },
       evidence: {
         type: "array",
@@ -71,7 +90,7 @@ const SUBMIT_FINDING = {
         required: ["title", "detail"],
       },
     },
-    required: ["classification", "confidence", "finding", "proposed_action", "evidence"],
+    required: ["classification", "confidence", "headline", "key_points", "finding", "proposed_action", "evidence"],
   },
 };
 
@@ -129,7 +148,7 @@ Operating rules for this run:
 
 /* ---------- the loop ---------- */
 
-export async function runAgent({ agent, userPrompt, emit }) {
+export async function runAgent({ agent, userPrompt, emit, signal }) {
   const cfg = AGENTS[agent];
   if (!cfg) throw new Error(`Unknown agent '${agent}'`);
   if (!process.env.ANTHROPIC_API_KEY) {
@@ -142,6 +161,9 @@ export async function runAgent({ agent, userPrompt, emit }) {
   let turns = 0;
 
   while (!submitted) {
+    // The browser hung up (reset pressed, tab closed). Stop before paying for
+    // another turn nobody will read.
+    if (signal?.aborted) throw new AbortedError();
     if (++turns > MAX_TURNS) {
       throw new Error(`${agent} exceeded ${MAX_TURNS} turns without calling ${cfg.terminal}.`);
     }
@@ -154,7 +176,7 @@ export async function runAgent({ agent, userPrompt, emit }) {
       system: PREAMBLE + skill(cfg.skillFile),
       tools: cfg.tools,
       messages,
-    });
+    }, { signal });
 
     for await (const event of stream) {
       if (event.type === "content_block_delta") {
@@ -164,6 +186,7 @@ export async function runAgent({ agent, userPrompt, emit }) {
     }
 
     const message = await stream.finalMessage();
+    if (signal?.aborted) throw new AbortedError();
     emit({ t: "turn_end" }); // lets the client flush its line buffer between turns
     messages.push({ role: "assistant", content: message.content });
 

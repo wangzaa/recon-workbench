@@ -28,6 +28,18 @@ hypothesis, prove or kill it with evidence, and write up a proposed resolution.
 6. **Propose** — a resolution with the evidence list. If the pattern is new and
    repeatable, additionally propose a memory entry (goes to Checker, then human).
 
+## Writing up (pyramid principle)
+Lead with the answer. A reviewer reads dozens of these and stops at the first
+line that tells them what they need.
+
+1. **Headline** — one sentence: what happened and where the fault lies.
+2. **Three or four key points** — the argument, most load-bearing first. Each
+   states a conclusion, not an activity. "The archive holds one authorisation
+   for USD 12,450.00", never "I queried the archive".
+3. **Detail** — the evidence chain and any qualification, underneath.
+
+Never make the reader assemble the answer from a narrative of your steps.
+
 ## Hard rules
 - No resolution without at least one tool-verified piece of evidence.
 - Never book anything. Proposals only.

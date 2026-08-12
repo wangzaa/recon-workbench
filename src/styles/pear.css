@@ -1,0 +1,113 @@
+/**
+ * pear.css — design tokens ported from altree-research/app/globals.css.
+ *
+ * That project is Next + Tailwind; this one is plain Vite + React with inline
+ * styles, so the Tailwind directives and @theme block are dropped and the
+ * custom properties and .btn classes are kept. Palette, easing, radii and
+ * button behaviour are unchanged, so the two apps read as one family.
+ */
+
+:root {
+  /* Pear core palette */
+  --color-black:               #000000;
+  --color-white:               #FFFFFF;
+
+  /* Signature accent */
+  --color-electric-cyan:       #00E5FF;
+  --color-electric-cyan-light: #CCFAFF;
+
+  /* Warm neutrals */
+  --color-off-white:           #F5F4F2;
+  --color-beige:               #E7E3D3;
+  --color-peach:               #FFDBB8;
+
+  /* App surface aliases */
+  --background: var(--color-off-white);
+  --foreground: var(--color-black);
+  --muted:      #585858;
+
+  /* Pear easing — every meaningful transition uses this */
+  --pear-ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Type stacks. Loaded from Google Fonts in index.html. */
+  --font-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono:  "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pear buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.2s var(--pear-ease),
+              color 0.2s var(--pear-ease),
+              transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+.btn:hover  { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+.btn:active { transform: translateY(0) scale(0.98); box-shadow: none; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
+
+.btn-primary           { background: var(--color-electric-cyan); color: var(--color-black); }
+.btn-primary:hover     { background: var(--color-black); color: var(--color-white); }
+
+.btn-secondary         { background: var(--color-black); color: var(--color-white); }
+.btn-secondary:hover   { background: var(--color-electric-cyan); color: var(--color-black); }
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--color-black);
+  color: var(--color-black);
+}
+.btn-outline:hover {
+  background: var(--color-electric-cyan);
+  color: var(--color-black);
+  border-color: var(--color-electric-cyan);
+}
+
+/* Smaller pill, for inline controls inside dense panels. */
+.btn-sm { padding: 0.4rem 0.9rem; font-size: 0.78rem; }
+
+/* Local additions: this app streams content in, the reference app reveals it
+   on scroll. Same easing, same intent. */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+.fade { animation: fadeUp 0.4s var(--pear-ease) both; }
+
+table { border-collapse: collapse; }
+
+button:focus-visible,
+a:focus-visible,
+label:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--color-electric-cyan);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, .fade, .btn { animation: none !important; transition: none !important; }
+  .btn:hover { transform: none; }
+}

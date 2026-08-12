@@ -9,7 +9,7 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import dotenv from "dotenv";
-import { runAgent, modelFor } from "./agents.js";
+import { runAgent, modelFor, AbortedError } from "./agents.js";
 
 // Load the project-root .env first; agents/.env is also honoured as a fallback
 // so a key dropped next to the SKILL.md files still works. Neither overrides a
@@ -72,8 +72,10 @@ export function agentApi() {
         // IncomingMessage fires once the request body has been consumed, which
         // for a POST is immediately — listening there suppresses every event.
         let closed = false;
+        const ac = new AbortController();
         res.on("close", () => {
           closed = true;
+          ac.abort(); // stops the in-flight model call rather than paying it out
         });
 
         try {
@@ -83,16 +85,22 @@ export function agentApi() {
           const { result, usage_turns } = await runAgent({
             agent,
             userPrompt: prompt,
+            signal: ac.signal,
             emit: (e) => {
               if (!closed) emit(e);
             },
           });
           emit({ t: "done", result, usage_turns });
         } catch (err) {
-          // Fail loudly: the browser surfaces this in the agent activity log
-          // and stops the run rather than quietly substituting scripted output.
-          console.error(`[agent:${agent}]`, err);
-          emit({ t: "error", message: err?.message || String(err) });
+          if (err instanceof AbortedError || err?.name === "AbortError" || closed) {
+            // Client hung up. Nothing to report — and nothing to report it to.
+            console.log(`[agent:${agent}] aborted by client`);
+          } else {
+            // Fail loudly: the browser surfaces this in the agent activity log
+            // and stops the run rather than quietly substituting scripted output.
+            console.error(`[agent:${agent}]`, err);
+            emit({ t: "error", message: err?.message || String(err) });
+          }
         } finally {
           res.end();
         }

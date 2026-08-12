@@ -8,26 +8,34 @@
  */
 
 export const THEME = {
-  ink: "#13253B",
-  inkSoft: "#3E5470",
-  paper: "#F7F9FB",
+  // Pear palette (altree-research/app/globals.css). Semantic hues are tuned to
+  // sit alongside it rather than fight it: the accent is electric cyan, the
+  // warning family is the peach, and surfaces are the warm neutrals.
+  ink: "#000000",
+  inkSoft: "#585858",
+  paper: "#F5F4F2",   // --color-off-white
   panel: "#FFFFFF",
-  line: "#DCE4EC",
-  steel: "#8CA0B5",
-  green: "#177A52",
-  greenBg: "#E9F5EF",
-  amber: "#B25E09",
-  amberBg: "#FCF3E7",
-  red: "#B3352E",
-  redBg: "#FBEDEC",
-  blue: "#1D5FA8",
-  blueBg: "#EAF2FB",
-  purple: "#6B4BA6",
-  purpleBg: "#F1EDF9",
+  line: "#E7E3D3",    // --color-beige
+  steel: "#8A8A85",
+
+  // accent — electric cyan. The pure token is unreadable as text on white,
+  // so text uses a darkened cyan and fills use the light tint.
+  cyan: "#00E5FF",
+  blue: "#00707E",
+  blueBg: "#CCFAFF",  // --color-electric-cyan-light
+
+  green: "#1F7A5C",
+  greenBg: "#E9F3EF",
+  amber: "#8A5214",
+  amberBg: "#FFDBB8", // --color-peach
+  red: "#A32E27",
+  redBg: "#F7E9E8",
+  purple: "#5B4A8A",
+  purpleBg: "#EFEDF7",
 };
 
 export const AGENTS = {
-  matcher: { name: "Matcher", kind: "Deterministic code", color: THEME.blue, bg: THEME.blueBg, skill: "agents/matcher/SKILL.md" },
+  matcher: { name: "Matcher", kind: "Deterministic code", color: THEME.blue, bg: THEME.blueBg, spec: "src/engine/README.md" },
   investigator: { name: "Investigator", kind: "LLM agent · multi-step", color: THEME.amber, bg: THEME.amberBg, skill: "agents/investigator/SKILL.md" },
   checker: { name: "Checker", kind: "LLM agent · four-eyes", color: THEME.purple, bg: THEME.purpleBg, skill: "agents/checker/SKILL.md" },
   scribe: { name: "Scribe", kind: "LLM agent · drafting", color: THEME.green, bg: THEME.greenBg, skill: "agents/scribe/SKILL.md" },

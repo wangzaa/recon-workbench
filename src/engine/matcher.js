@@ -1,7 +1,7 @@
 /**
  * matcher.js — deterministic reconciliation engine
  * ------------------------------------------------
- * This is real, auditable code — NOT an LLM. See agents/matcher/SKILL.md.
+ * This is real, auditable code — NOT an LLM. Spec: src/engine/README.md.
  * It runs the passes in order and raises typed exception groups for
  * everything it cannot resolve by rule. It never guesses and never resolves.
  *

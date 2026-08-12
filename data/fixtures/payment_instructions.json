@@ -1,15 +1,1108 @@
 {
   "_comment": "Synthetic payment-instruction archive. Keyed by wire reference. The authorised amount is the source of truth for what the bank was instructed to pay.",
-  "WIR-88231": { "reference": "WIR-88231", "instructed_amount": 45200.00, "direction": "debit", "beneficiary": "Meridian Capital", "purpose": "settlement", "authorised_by": "j.okafor", "authorised_at": "2026-08-09T15:22:10Z", "document_ref": "PI-2026-08-0231" },
-  "WIR-88232": { "reference": "WIR-88232", "instructed_amount": 18750.00, "direction": "debit", "beneficiary": "Ashford Trading", "purpose": "margin call", "authorised_by": "j.okafor", "authorised_at": "2026-08-09T15:31:44Z", "document_ref": "PI-2026-08-0232" },
-  "WIR-88233": { "reference": "WIR-88233", "instructed_amount": 12450.00, "direction": "debit", "beneficiary": "Corvus Partners", "purpose": "fee payment", "authorised_by": "r.delacroix", "authorised_at": "2026-08-09T16:04:02Z", "document_ref": "PI-2026-08-0233", "note": "Single authorisation on file. No amendment or cancellation recorded." },
-  "WIR-88234": { "reference": "WIR-88234", "instructed_amount": 7420.00, "direction": "debit", "beneficiary": "Correspondent custody services", "purpose": "custody invoice Q3", "authorised_by": "r.delacroix", "authorised_at": "2026-08-09T16:11:38Z", "document_ref": "PI-2026-08-0234" },
-  "WIR-88235": { "reference": "WIR-88235", "instructed_amount": 8300.00, "direction": "debit", "beneficiary": "Tallis & Co", "purpose": "settlement", "authorised_by": "j.okafor", "authorised_at": "2026-08-09T16:40:19Z", "document_ref": "PI-2026-08-0235", "note": "One authorisation only. No duplicate or re-issued instruction on file." },
-  "WIR-88236": { "reference": "WIR-88236", "instructed_amount": 60000.00, "direction": "debit", "beneficiary": "Ridgeline Fund", "purpose": "transfer", "authorised_by": "m.saito", "authorised_at": "2026-08-09T17:02:55Z", "document_ref": "PI-2026-08-0236" },
-  "WIR-88237": { "reference": "WIR-88237", "instructed_amount": 27500.00, "direction": "debit", "beneficiary": "Beaumont", "purpose": "settlement T+2", "authorised_by": "m.saito", "authorised_at": "2026-08-10T16:58:12Z", "document_ref": "PI-2026-08-0237", "note": "Authorised late in the business day." },
-  "WIR-88238": { "reference": "WIR-88238", "instructed_amount": 33800.00, "direction": "debit", "beneficiary": "Payroll funding account", "purpose": "payroll", "authorised_by": "m.saito", "authorised_at": "2026-08-09T14:10:00Z", "document_ref": "PI-2026-08-0238" },
-  "WIR-88239": { "reference": "WIR-88239", "instructed_amount": 2000.00, "direction": "debit", "beneficiary": "Osprey Services Ltd", "purpose": "invoice 4471 part payment 1 of 2", "authorised_by": "r.delacroix", "authorised_at": "2026-08-09T11:20:31Z", "document_ref": "PI-2026-08-0239", "note": "Invoice 4471 total USD 5,500.00, authorised as two part-payments." },
-  "WIR-88240": { "reference": "WIR-88240", "instructed_amount": 3500.00, "direction": "debit", "beneficiary": "Osprey Services Ltd", "purpose": "invoice 4471 part payment 2 of 2", "authorised_by": "r.delacroix", "authorised_at": "2026-08-09T11:21:05Z", "document_ref": "PI-2026-08-0240", "note": "Invoice 4471 total USD 5,500.00, authorised as two part-payments." },
-  "WIR-88241": { "reference": "WIR-88241", "instructed_amount": 19100.00, "direction": "debit", "beneficiary": "Foxglove", "purpose": "settlement", "authorised_by": "j.okafor", "authorised_at": "2026-08-09T13:44:27Z", "document_ref": "PI-2026-08-0241" },
-  "WIR-88242": { "reference": "WIR-88242", "instructed_amount": 9600.00, "direction": "debit", "beneficiary": "Latchford", "purpose": "margin return", "authorised_by": "j.okafor", "authorised_at": "2026-08-09T13:51:09Z", "document_ref": "PI-2026-08-0242" }
+  "WIR-88231": {
+    "reference": "WIR-88231",
+    "instructed_amount": 118040.43,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "fee payment",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T16:39:28Z",
+    "document_ref": "PI-2026-08-8231"
+  },
+  "WIR-88232": {
+    "reference": "WIR-88232",
+    "instructed_amount": 45978.78,
+    "direction": "debit",
+    "beneficiary": "Castellan",
+    "purpose": "fee payment",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T14:32:47Z",
+    "document_ref": "PI-2026-08-8232"
+  },
+  "WIR-88233": {
+    "reference": "WIR-88233",
+    "instructed_amount": 4898.72,
+    "direction": "debit",
+    "beneficiary": "Drummond",
+    "purpose": "transfer",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T11:42:30Z",
+    "document_ref": "PI-2026-08-8233"
+  },
+  "WIR-88234": {
+    "reference": "WIR-88234",
+    "instructed_amount": 47443.52,
+    "direction": "debit",
+    "beneficiary": "Camborne Holdings",
+    "purpose": "margin return",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:11:04Z",
+    "document_ref": "PI-2026-08-8234"
+  },
+  "WIR-88235": {
+    "reference": "WIR-88235",
+    "instructed_amount": 6783.19,
+    "direction": "debit",
+    "beneficiary": "Foxglove",
+    "purpose": "settlement",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T16:44:30Z",
+    "document_ref": "PI-2026-08-8235"
+  },
+  "WIR-88236": {
+    "reference": "WIR-88236",
+    "instructed_amount": 135225.5,
+    "direction": "debit",
+    "beneficiary": "Brightwater",
+    "purpose": "fee payment",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:36:06Z",
+    "document_ref": "PI-2026-08-8236"
+  },
+  "WIR-88237": {
+    "reference": "WIR-88237",
+    "instructed_amount": 69274.58,
+    "direction": "debit",
+    "beneficiary": "Brightwater",
+    "purpose": "fee payment",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T14:27:08Z",
+    "document_ref": "PI-2026-08-8237"
+  },
+  "WIR-88238": {
+    "reference": "WIR-88238",
+    "instructed_amount": 143044.38,
+    "direction": "debit",
+    "beneficiary": "Beaumont",
+    "purpose": "custody invoice",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T11:51:29Z",
+    "document_ref": "PI-2026-08-8238"
+  },
+  "WIR-88239": {
+    "reference": "WIR-88239",
+    "instructed_amount": 127210.4,
+    "direction": "debit",
+    "beneficiary": "Kelvedon",
+    "purpose": "fee payment",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T13:21:29Z",
+    "document_ref": "PI-2026-08-8239"
+  },
+  "WIR-88240": {
+    "reference": "WIR-88240",
+    "instructed_amount": 94230.38,
+    "direction": "debit",
+    "beneficiary": "Langport",
+    "purpose": "margin return",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T10:39:18Z",
+    "document_ref": "PI-2026-08-8240"
+  },
+  "WIR-88241": {
+    "reference": "WIR-88241",
+    "instructed_amount": 30150.99,
+    "direction": "debit",
+    "beneficiary": "Inverness",
+    "purpose": "margin call",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T13:14:05Z",
+    "document_ref": "PI-2026-08-8241"
+  },
+  "WIR-88242": {
+    "reference": "WIR-88242",
+    "instructed_amount": 76584.77,
+    "direction": "debit",
+    "beneficiary": "Osprey Services",
+    "purpose": "payroll funding",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:28:33Z",
+    "document_ref": "PI-2026-08-8242"
+  },
+  "WIR-88243": {
+    "reference": "WIR-88243",
+    "instructed_amount": 118106.54,
+    "direction": "debit",
+    "beneficiary": "Latchford",
+    "purpose": "payroll funding",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T09:17:24Z",
+    "document_ref": "PI-2026-08-8243"
+  },
+  "WIR-88244": {
+    "reference": "WIR-88244",
+    "instructed_amount": 67385.42,
+    "direction": "debit",
+    "beneficiary": "Marlowe",
+    "purpose": "margin call",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T14:58:21Z",
+    "document_ref": "PI-2026-08-8244"
+  },
+  "WIR-88245": {
+    "reference": "WIR-88245",
+    "instructed_amount": 114801.57,
+    "direction": "debit",
+    "beneficiary": "Grantham",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T11:05:40Z",
+    "document_ref": "PI-2026-08-8245"
+  },
+  "WIR-88246": {
+    "reference": "WIR-88246",
+    "instructed_amount": 68710.66,
+    "direction": "debit",
+    "beneficiary": "Westmoreland",
+    "purpose": "invoice",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T15:23:12Z",
+    "document_ref": "PI-2026-08-8246"
+  },
+  "WIR-88247": {
+    "reference": "WIR-88247",
+    "instructed_amount": 131680.3,
+    "direction": "debit",
+    "beneficiary": "Ellery & Sons",
+    "purpose": "invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T11:07:36Z",
+    "document_ref": "PI-2026-08-8247"
+  },
+  "WIR-88248": {
+    "reference": "WIR-88248",
+    "instructed_amount": 66990.12,
+    "direction": "debit",
+    "beneficiary": "Kingsmere",
+    "purpose": "margin return",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T16:21:26Z",
+    "document_ref": "PI-2026-08-8248"
+  },
+  "WIR-88249": {
+    "reference": "WIR-88249",
+    "instructed_amount": 96711.64,
+    "direction": "debit",
+    "beneficiary": "Jardine",
+    "purpose": "settlement",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T10:19:05Z",
+    "document_ref": "PI-2026-08-8249"
+  },
+  "WIR-88250": {
+    "reference": "WIR-88250",
+    "instructed_amount": 115782.75,
+    "direction": "debit",
+    "beneficiary": "Meridian Capital",
+    "purpose": "margin call",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T09:58:24Z",
+    "document_ref": "PI-2026-08-8250"
+  },
+  "WIR-88251": {
+    "reference": "WIR-88251",
+    "instructed_amount": 142723.91,
+    "direction": "debit",
+    "beneficiary": "Inverness",
+    "purpose": "fee payment",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T12:51:44Z",
+    "document_ref": "PI-2026-08-8251"
+  },
+  "WIR-88252": {
+    "reference": "WIR-88252",
+    "instructed_amount": 106756.73,
+    "direction": "debit",
+    "beneficiary": "Northcliff",
+    "purpose": "payroll funding",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T16:28:58Z",
+    "document_ref": "PI-2026-08-8252"
+  },
+  "WIR-88253": {
+    "reference": "WIR-88253",
+    "instructed_amount": 115750.43,
+    "direction": "debit",
+    "beneficiary": "Eastcote",
+    "purpose": "invoice",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:01:53Z",
+    "document_ref": "PI-2026-08-8253"
+  },
+  "WIR-88254": {
+    "reference": "WIR-88254",
+    "instructed_amount": 44904.6,
+    "direction": "debit",
+    "beneficiary": "Halvorsen AM",
+    "purpose": "custody invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:47:29Z",
+    "document_ref": "PI-2026-08-8254"
+  },
+  "WIR-88255": {
+    "reference": "WIR-88255",
+    "instructed_amount": 12450,
+    "direction": "debit",
+    "beneficiary": "Corvus Partners",
+    "purpose": "fee payment",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T12:30:47Z",
+    "document_ref": "PI-2026-08-8255",
+    "note": "Single authorisation on file. No amendment or cancellation recorded."
+  },
+  "WIR-88256": {
+    "reference": "WIR-88256",
+    "instructed_amount": 6299.1,
+    "direction": "debit",
+    "beneficiary": "Sable Point",
+    "purpose": "margin call",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:48:56Z",
+    "document_ref": "PI-2026-08-8256"
+  },
+  "WIR-88257": {
+    "reference": "WIR-88257",
+    "instructed_amount": 102204.74,
+    "direction": "debit",
+    "beneficiary": "Drummond",
+    "purpose": "margin call",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:13:16Z",
+    "document_ref": "PI-2026-08-8257"
+  },
+  "WIR-88258": {
+    "reference": "WIR-88258",
+    "instructed_amount": 60148.99,
+    "direction": "debit",
+    "beneficiary": "Underhill",
+    "purpose": "margin return",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:35:06Z",
+    "document_ref": "PI-2026-08-8258"
+  },
+  "WIR-88259": {
+    "reference": "WIR-88259",
+    "instructed_amount": 92098.82,
+    "direction": "debit",
+    "beneficiary": "Grantham",
+    "purpose": "payroll funding",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T11:03:53Z",
+    "document_ref": "PI-2026-08-8259"
+  },
+  "WIR-88260": {
+    "reference": "WIR-88260",
+    "instructed_amount": 60930.87,
+    "direction": "debit",
+    "beneficiary": "Blythe",
+    "purpose": "transfer",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:04:55Z",
+    "document_ref": "PI-2026-08-8260"
+  },
+  "WIR-88261": {
+    "reference": "WIR-88261",
+    "instructed_amount": 99744.52,
+    "direction": "debit",
+    "beneficiary": "Lowenstein",
+    "purpose": "margin return",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:10:14Z",
+    "document_ref": "PI-2026-08-8261"
+  },
+  "WIR-88262": {
+    "reference": "WIR-88262",
+    "instructed_amount": 125157.02,
+    "direction": "debit",
+    "beneficiary": "Beaumont",
+    "purpose": "transfer",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T11:23:11Z",
+    "document_ref": "PI-2026-08-8262"
+  },
+  "WIR-88263": {
+    "reference": "WIR-88263",
+    "instructed_amount": 142923.78,
+    "direction": "debit",
+    "beneficiary": "Corvus Partners",
+    "purpose": "custody invoice",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T16:46:16Z",
+    "document_ref": "PI-2026-08-8263"
+  },
+  "WIR-88264": {
+    "reference": "WIR-88264",
+    "instructed_amount": 90857.42,
+    "direction": "debit",
+    "beneficiary": "Arbor Vale",
+    "purpose": "margin call",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T13:51:36Z",
+    "document_ref": "PI-2026-08-8264"
+  },
+  "WIR-88265": {
+    "reference": "WIR-88265",
+    "instructed_amount": 20400.34,
+    "direction": "debit",
+    "beneficiary": "Pemberton",
+    "purpose": "payroll funding",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T09:30:56Z",
+    "document_ref": "PI-2026-08-8265"
+  },
+  "WIR-88266": {
+    "reference": "WIR-88266",
+    "instructed_amount": 63273.27,
+    "direction": "debit",
+    "beneficiary": "Oakhurst",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T10:08:16Z",
+    "document_ref": "PI-2026-08-8266"
+  },
+  "WIR-88267": {
+    "reference": "WIR-88267",
+    "instructed_amount": 37521.89,
+    "direction": "debit",
+    "beneficiary": "Oakhurst",
+    "purpose": "fee payment",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T15:11:38Z",
+    "document_ref": "PI-2026-08-8267"
+  },
+  "WIR-88268": {
+    "reference": "WIR-88268",
+    "instructed_amount": 135265.54,
+    "direction": "debit",
+    "beneficiary": "Osprey Services",
+    "purpose": "payroll funding",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T12:53:23Z",
+    "document_ref": "PI-2026-08-8268"
+  },
+  "WIR-88269": {
+    "reference": "WIR-88269",
+    "instructed_amount": 72394.62,
+    "direction": "debit",
+    "beneficiary": "Langport",
+    "purpose": "margin call",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T15:28:07Z",
+    "document_ref": "PI-2026-08-8269"
+  },
+  "WIR-88270": {
+    "reference": "WIR-88270",
+    "instructed_amount": 111901.26,
+    "direction": "debit",
+    "beneficiary": "Jessup Capital",
+    "purpose": "margin call",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:39:08Z",
+    "document_ref": "PI-2026-08-8270"
+  },
+  "WIR-88271": {
+    "reference": "WIR-88271",
+    "instructed_amount": 29598.43,
+    "direction": "debit",
+    "beneficiary": "Lowenstein",
+    "purpose": "fee payment",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T09:12:52Z",
+    "document_ref": "PI-2026-08-8271"
+  },
+  "WIR-88272": {
+    "reference": "WIR-88272",
+    "instructed_amount": 40153.72,
+    "direction": "debit",
+    "beneficiary": "Aldergate",
+    "purpose": "margin call",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T11:44:27Z",
+    "document_ref": "PI-2026-08-8272"
+  },
+  "WIR-88273": {
+    "reference": "WIR-88273",
+    "instructed_amount": 8300,
+    "direction": "debit",
+    "beneficiary": "Tallis & Co",
+    "purpose": "settlement",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T09:37:53Z",
+    "document_ref": "PI-2026-08-8273",
+    "note": "One authorisation only. No duplicate or re-issued instruction on file."
+  },
+  "WIR-88274": {
+    "reference": "WIR-88274",
+    "instructed_amount": 109801.57,
+    "direction": "debit",
+    "beneficiary": "Halvorsen AM",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:04:05Z",
+    "document_ref": "PI-2026-08-8274"
+  },
+  "WIR-88275": {
+    "reference": "WIR-88275",
+    "instructed_amount": 50521.99,
+    "direction": "debit",
+    "beneficiary": "Kingsmere",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:45:12Z",
+    "document_ref": "PI-2026-08-8275"
+  },
+  "WIR-88276": {
+    "reference": "WIR-88276",
+    "instructed_amount": 149580.41,
+    "direction": "debit",
+    "beneficiary": "Jardine",
+    "purpose": "custody invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:44:56Z",
+    "document_ref": "PI-2026-08-8276"
+  },
+  "WIR-88277": {
+    "reference": "WIR-88277",
+    "instructed_amount": 38077.74,
+    "direction": "debit",
+    "beneficiary": "Redgrave",
+    "purpose": "margin return",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:55:05Z",
+    "document_ref": "PI-2026-08-8277"
+  },
+  "WIR-88278": {
+    "reference": "WIR-88278",
+    "instructed_amount": 39748.23,
+    "direction": "debit",
+    "beneficiary": "Jardine",
+    "purpose": "invoice",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T12:50:18Z",
+    "document_ref": "PI-2026-08-8278"
+  },
+  "WIR-88279": {
+    "reference": "WIR-88279",
+    "instructed_amount": 145903.37,
+    "direction": "debit",
+    "beneficiary": "Camborne Holdings",
+    "purpose": "transfer",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T12:44:02Z",
+    "document_ref": "PI-2026-08-8279"
+  },
+  "WIR-88280": {
+    "reference": "WIR-88280",
+    "instructed_amount": 141436.97,
+    "direction": "debit",
+    "beneficiary": "Beaumont",
+    "purpose": "margin call",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T13:30:03Z",
+    "document_ref": "PI-2026-08-8280"
+  },
+  "WIR-88281": {
+    "reference": "WIR-88281",
+    "instructed_amount": 26270.53,
+    "direction": "debit",
+    "beneficiary": "Lowenstein",
+    "purpose": "margin call",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T16:17:55Z",
+    "document_ref": "PI-2026-08-8281"
+  },
+  "WIR-88282": {
+    "reference": "WIR-88282",
+    "instructed_amount": 13968.01,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:54:25Z",
+    "document_ref": "PI-2026-08-8282"
+  },
+  "WIR-88283": {
+    "reference": "WIR-88283",
+    "instructed_amount": 93031.74,
+    "direction": "debit",
+    "beneficiary": "Aldergate",
+    "purpose": "margin call",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:05:17Z",
+    "document_ref": "PI-2026-08-8283"
+  },
+  "WIR-88284": {
+    "reference": "WIR-88284",
+    "instructed_amount": 48384.1,
+    "direction": "debit",
+    "beneficiary": "Marlowe",
+    "purpose": "custody invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T11:19:30Z",
+    "document_ref": "PI-2026-08-8284"
+  },
+  "WIR-88285": {
+    "reference": "WIR-88285",
+    "instructed_amount": 127202.28,
+    "direction": "debit",
+    "beneficiary": "Halvorsen AM",
+    "purpose": "settlement",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T09:51:34Z",
+    "document_ref": "PI-2026-08-8285"
+  },
+  "WIR-88286": {
+    "reference": "WIR-88286",
+    "instructed_amount": 118757.72,
+    "direction": "debit",
+    "beneficiary": "Underhill",
+    "purpose": "invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:26:29Z",
+    "document_ref": "PI-2026-08-8286"
+  },
+  "WIR-88287": {
+    "reference": "WIR-88287",
+    "instructed_amount": 46699.29,
+    "direction": "debit",
+    "beneficiary": "Harrowgate",
+    "purpose": "transfer",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T14:31:14Z",
+    "document_ref": "PI-2026-08-8287"
+  },
+  "WIR-88288": {
+    "reference": "WIR-88288",
+    "instructed_amount": 132909.05,
+    "direction": "debit",
+    "beneficiary": "Meridian Capital",
+    "purpose": "settlement",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T12:19:01Z",
+    "document_ref": "PI-2026-08-8288"
+  },
+  "WIR-88289": {
+    "reference": "WIR-88289",
+    "instructed_amount": 83953.48,
+    "direction": "debit",
+    "beneficiary": "Marlowe",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T14:49:34Z",
+    "document_ref": "PI-2026-08-8289"
+  },
+  "WIR-88290": {
+    "reference": "WIR-88290",
+    "instructed_amount": 114150.79,
+    "direction": "debit",
+    "beneficiary": "Fairhaven",
+    "purpose": "margin call",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T14:02:39Z",
+    "document_ref": "PI-2026-08-8290"
+  },
+  "WIR-88291": {
+    "reference": "WIR-88291",
+    "instructed_amount": 146187.93,
+    "direction": "debit",
+    "beneficiary": "Pemberton",
+    "purpose": "payroll funding",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T16:50:31Z",
+    "document_ref": "PI-2026-08-8291"
+  },
+  "WIR-88292": {
+    "reference": "WIR-88292",
+    "instructed_amount": 76253.37,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "custody invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T16:56:37Z",
+    "document_ref": "PI-2026-08-8292"
+  },
+  "WIR-88293": {
+    "reference": "WIR-88293",
+    "instructed_amount": 76834.05,
+    "direction": "debit",
+    "beneficiary": "Pinebrook",
+    "purpose": "settlement",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T10:31:16Z",
+    "document_ref": "PI-2026-08-8293"
+  },
+  "WIR-88294": {
+    "reference": "WIR-88294",
+    "instructed_amount": 58807.63,
+    "direction": "debit",
+    "beneficiary": "Halvorsen AM",
+    "purpose": "transfer",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:49:40Z",
+    "document_ref": "PI-2026-08-8294"
+  },
+  "WIR-88295": {
+    "reference": "WIR-88295",
+    "instructed_amount": 27500,
+    "direction": "debit",
+    "beneficiary": "Beaumont",
+    "purpose": "settlement T+2",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T11:20:03Z",
+    "document_ref": "PI-2026-08-8295",
+    "note": "Authorised late in the business day."
+  },
+  "WIR-88296": {
+    "reference": "WIR-88296",
+    "instructed_amount": 143895.81,
+    "direction": "debit",
+    "beneficiary": "Hollis",
+    "purpose": "invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T12:31:00Z",
+    "document_ref": "PI-2026-08-8296"
+  },
+  "WIR-88297": {
+    "reference": "WIR-88297",
+    "instructed_amount": 85730.08,
+    "direction": "debit",
+    "beneficiary": "Harrowgate",
+    "purpose": "margin return",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:30:40Z",
+    "document_ref": "PI-2026-08-8297"
+  },
+  "WIR-88298": {
+    "reference": "WIR-88298",
+    "instructed_amount": 128383.13,
+    "direction": "debit",
+    "beneficiary": "Ellery & Sons",
+    "purpose": "custody invoice",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T14:14:33Z",
+    "document_ref": "PI-2026-08-8298"
+  },
+  "WIR-88299": {
+    "reference": "WIR-88299",
+    "instructed_amount": 142981.63,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "custody invoice",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T15:19:10Z",
+    "document_ref": "PI-2026-08-8299"
+  },
+  "WIR-88300": {
+    "reference": "WIR-88300",
+    "instructed_amount": 43575.1,
+    "direction": "debit",
+    "beneficiary": "Halvorsen AM",
+    "purpose": "transfer",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:51:08Z",
+    "document_ref": "PI-2026-08-8300"
+  },
+  "WIR-88301": {
+    "reference": "WIR-88301",
+    "instructed_amount": 142013.8,
+    "direction": "debit",
+    "beneficiary": "Camborne Holdings",
+    "purpose": "transfer",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T15:38:29Z",
+    "document_ref": "PI-2026-08-8301"
+  },
+  "WIR-88302": {
+    "reference": "WIR-88302",
+    "instructed_amount": 106733.21,
+    "direction": "debit",
+    "beneficiary": "Blythe",
+    "purpose": "settlement",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T13:57:52Z",
+    "document_ref": "PI-2026-08-8302"
+  },
+  "WIR-88303": {
+    "reference": "WIR-88303",
+    "instructed_amount": 94398.79,
+    "direction": "debit",
+    "beneficiary": "Beaumont",
+    "purpose": "transfer",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T13:50:28Z",
+    "document_ref": "PI-2026-08-8303"
+  },
+  "WIR-88304": {
+    "reference": "WIR-88304",
+    "instructed_amount": 95461.52,
+    "direction": "debit",
+    "beneficiary": "Inverness",
+    "purpose": "invoice",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T16:00:30Z",
+    "document_ref": "PI-2026-08-8304"
+  },
+  "WIR-88305": {
+    "reference": "WIR-88305",
+    "instructed_amount": 137231.98,
+    "direction": "debit",
+    "beneficiary": "Westmoreland",
+    "purpose": "custody invoice",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T10:46:45Z",
+    "document_ref": "PI-2026-08-8305"
+  },
+  "WIR-88306": {
+    "reference": "WIR-88306",
+    "instructed_amount": 105505.46,
+    "direction": "debit",
+    "beneficiary": "Oakhurst",
+    "purpose": "settlement",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:46:56Z",
+    "document_ref": "PI-2026-08-8306"
+  },
+  "WIR-88307": {
+    "reference": "WIR-88307",
+    "instructed_amount": 24410.88,
+    "direction": "debit",
+    "beneficiary": "Langport",
+    "purpose": "custody invoice",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T10:56:39Z",
+    "document_ref": "PI-2026-08-8307"
+  },
+  "WIR-88308": {
+    "reference": "WIR-88308",
+    "instructed_amount": 100191.75,
+    "direction": "debit",
+    "beneficiary": "Eastcote",
+    "purpose": "fee payment",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T11:28:37Z",
+    "document_ref": "PI-2026-08-8308"
+  },
+  "WIR-88309": {
+    "reference": "WIR-88309",
+    "instructed_amount": 139832.03,
+    "direction": "debit",
+    "beneficiary": "Fenwick",
+    "purpose": "transfer",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T14:27:18Z",
+    "document_ref": "PI-2026-08-8309"
+  },
+  "WIR-88310": {
+    "reference": "WIR-88310",
+    "instructed_amount": 149886.63,
+    "direction": "debit",
+    "beneficiary": "Fenwick",
+    "purpose": "margin return",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T15:28:57Z",
+    "document_ref": "PI-2026-08-8310"
+  },
+  "WIR-88311": {
+    "reference": "WIR-88311",
+    "instructed_amount": 117862.34,
+    "direction": "debit",
+    "beneficiary": "Jessup Capital",
+    "purpose": "invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:17:51Z",
+    "document_ref": "PI-2026-08-8311"
+  },
+  "WIR-88312": {
+    "reference": "WIR-88312",
+    "instructed_amount": 95033.61,
+    "direction": "debit",
+    "beneficiary": "Brightwater",
+    "purpose": "invoice",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T15:16:09Z",
+    "document_ref": "PI-2026-08-8312"
+  },
+  "WIR-88313": {
+    "reference": "WIR-88313",
+    "instructed_amount": 25665.37,
+    "direction": "debit",
+    "beneficiary": "Redgrave",
+    "purpose": "transfer",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T12:16:22Z",
+    "document_ref": "PI-2026-08-8313"
+  },
+  "WIR-88314": {
+    "reference": "WIR-88314",
+    "instructed_amount": 59133.7,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "margin return",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T12:34:21Z",
+    "document_ref": "PI-2026-08-8314"
+  },
+  "WIR-88315": {
+    "reference": "WIR-88315",
+    "instructed_amount": 82513.23,
+    "direction": "debit",
+    "beneficiary": "Zenneck",
+    "purpose": "transfer",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T14:33:16Z",
+    "document_ref": "PI-2026-08-8315"
+  },
+  "WIR-88316": {
+    "reference": "WIR-88316",
+    "instructed_amount": 84633.66,
+    "direction": "debit",
+    "beneficiary": "Yardley",
+    "purpose": "custody invoice",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T15:45:59Z",
+    "document_ref": "PI-2026-08-8316"
+  },
+  "WIR-88317": {
+    "reference": "WIR-88317",
+    "instructed_amount": 14601.98,
+    "direction": "debit",
+    "beneficiary": "Foxglove",
+    "purpose": "settlement",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T14:21:48Z",
+    "document_ref": "PI-2026-08-8317"
+  },
+  "WIR-88318": {
+    "reference": "WIR-88318",
+    "instructed_amount": 73219.57,
+    "direction": "debit",
+    "beneficiary": "Ridgeline Fund",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:59:39Z",
+    "document_ref": "PI-2026-08-8318"
+  },
+  "WIR-88319": {
+    "reference": "WIR-88319",
+    "instructed_amount": 65535.55,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "settlement",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:21:18Z",
+    "document_ref": "PI-2026-08-8319"
+  },
+  "WIR-88320": {
+    "reference": "WIR-88320",
+    "instructed_amount": 138395.97,
+    "direction": "debit",
+    "beneficiary": "Stanhope",
+    "purpose": "custody invoice",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T12:57:09Z",
+    "document_ref": "PI-2026-08-8320"
+  },
+  "WIR-88321": {
+    "reference": "WIR-88321",
+    "instructed_amount": 2000,
+    "direction": "debit",
+    "beneficiary": "Osprey Services Ltd",
+    "purpose": "invoice 4471 part payment",
+    "authorised_by": "m.saito",
+    "authorised_at": "2026-08-09T16:31:29Z",
+    "document_ref": "PI-2026-08-8321",
+    "note": "Invoice 4471 total USD 5,500.00, authorised as two part-payments."
+  },
+  "WIR-88322": {
+    "reference": "WIR-88322",
+    "instructed_amount": 3500,
+    "direction": "debit",
+    "beneficiary": "Osprey Services Ltd",
+    "purpose": "invoice 4471 part payment",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T15:10:00Z",
+    "document_ref": "PI-2026-08-8322",
+    "note": "Invoice 4471 total USD 5,500.00, authorised as two part-payments."
+  },
+  "WIR-88323": {
+    "reference": "WIR-88323",
+    "instructed_amount": 108584.57,
+    "direction": "debit",
+    "beneficiary": "Arbor Vale",
+    "purpose": "margin call",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T16:06:44Z",
+    "document_ref": "PI-2026-08-8323"
+  },
+  "WIR-88324": {
+    "reference": "WIR-88324",
+    "instructed_amount": 118355.86,
+    "direction": "debit",
+    "beneficiary": "Brightwater",
+    "purpose": "invoice",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T09:05:57Z",
+    "document_ref": "PI-2026-08-8324"
+  },
+  "WIR-88325": {
+    "reference": "WIR-88325",
+    "instructed_amount": 16727.61,
+    "direction": "debit",
+    "beneficiary": "Pemberton",
+    "purpose": "margin return",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T12:33:06Z",
+    "document_ref": "PI-2026-08-8325"
+  },
+  "WIR-88326": {
+    "reference": "WIR-88326",
+    "instructed_amount": 113815.68,
+    "direction": "debit",
+    "beneficiary": "Harrowgate",
+    "purpose": "settlement",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T11:47:17Z",
+    "document_ref": "PI-2026-08-8326"
+  },
+  "WIR-88327": {
+    "reference": "WIR-88327",
+    "instructed_amount": 78304.42,
+    "direction": "debit",
+    "beneficiary": "Dunmore",
+    "purpose": "margin return",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T11:08:10Z",
+    "document_ref": "PI-2026-08-8327"
+  },
+  "WIR-88328": {
+    "reference": "WIR-88328",
+    "instructed_amount": 104799.77,
+    "direction": "debit",
+    "beneficiary": "Sable Point",
+    "purpose": "settlement",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T13:07:06Z",
+    "document_ref": "PI-2026-08-8328"
+  },
+  "WIR-88329": {
+    "reference": "WIR-88329",
+    "instructed_amount": 129662.76,
+    "direction": "debit",
+    "beneficiary": "Brightwater",
+    "purpose": "settlement",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T09:38:10Z",
+    "document_ref": "PI-2026-08-8329"
+  },
+  "WIR-88330": {
+    "reference": "WIR-88330",
+    "instructed_amount": 129814.46,
+    "direction": "debit",
+    "beneficiary": "Redgrave",
+    "purpose": "margin return",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T13:44:41Z",
+    "document_ref": "PI-2026-08-8330"
+  },
+  "WIR-88331": {
+    "reference": "WIR-88331",
+    "instructed_amount": 89374.48,
+    "direction": "debit",
+    "beneficiary": "Yardley",
+    "purpose": "invoice",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T09:40:42Z",
+    "document_ref": "PI-2026-08-8331"
+  },
+  "WIR-88332": {
+    "reference": "WIR-88332",
+    "instructed_amount": 19704.21,
+    "direction": "debit",
+    "beneficiary": "Tallis & Co",
+    "purpose": "margin call",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T11:58:39Z",
+    "document_ref": "PI-2026-08-8332"
+  },
+  "WIR-88333": {
+    "reference": "WIR-88333",
+    "instructed_amount": 90606.8,
+    "direction": "debit",
+    "beneficiary": "Camborne Holdings",
+    "purpose": "custody invoice",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T11:40:47Z",
+    "document_ref": "PI-2026-08-8333"
+  },
+  "WIR-88334": {
+    "reference": "WIR-88334",
+    "instructed_amount": 98874.43,
+    "direction": "debit",
+    "beneficiary": "Inverness",
+    "purpose": "margin return",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T16:53:21Z",
+    "document_ref": "PI-2026-08-8334"
+  },
+  "WIR-88335": {
+    "reference": "WIR-88335",
+    "instructed_amount": 126644.59,
+    "direction": "debit",
+    "beneficiary": "Ellery & Sons",
+    "purpose": "fee payment",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T12:47:07Z",
+    "document_ref": "PI-2026-08-8335"
+  },
+  "WIR-88336": {
+    "reference": "WIR-88336",
+    "instructed_amount": 103565.96,
+    "direction": "debit",
+    "beneficiary": "Foxglove",
+    "purpose": "margin return",
+    "authorised_by": "a.lindqvist",
+    "authorised_at": "2026-08-09T15:18:06Z",
+    "document_ref": "PI-2026-08-8336"
+  },
+  "WIR-88337": {
+    "reference": "WIR-88337",
+    "instructed_amount": 107591.16,
+    "direction": "debit",
+    "beneficiary": "Langport",
+    "purpose": "settlement",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T14:52:52Z",
+    "document_ref": "PI-2026-08-8337"
+  },
+  "WIR-88338": {
+    "reference": "WIR-88338",
+    "instructed_amount": 108429.83,
+    "direction": "debit",
+    "beneficiary": "Glenlivet Partners",
+    "purpose": "payroll funding",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T13:50:29Z",
+    "document_ref": "PI-2026-08-8338"
+  },
+  "WIR-88339": {
+    "reference": "WIR-88339",
+    "instructed_amount": 139780.42,
+    "direction": "debit",
+    "beneficiary": "Thackeray",
+    "purpose": "fee payment",
+    "authorised_by": "j.okafor",
+    "authorised_at": "2026-08-09T09:50:53Z",
+    "document_ref": "PI-2026-08-8339"
+  },
+  "WIR-88340": {
+    "reference": "WIR-88340",
+    "instructed_amount": 38203.08,
+    "direction": "debit",
+    "beneficiary": "Latchford",
+    "purpose": "settlement",
+    "authorised_by": "r.delacroix",
+    "authorised_at": "2026-08-09T09:31:04Z",
+    "document_ref": "PI-2026-08-8340"
+  }
 }

@@ -9,12 +9,17 @@
  * Run one agent, streaming events to `onEvent` as they arrive.
  * Resolves with the agent's structured submission. Rejects loudly on failure —
  * there is no scripted fallback.
+ *
+ * Pass an AbortSignal to cancel: aborting closes the HTTP connection, which the
+ * server sees and uses to stop the model call, and this function then throws an
+ * AbortError the caller is expected to swallow.
  */
-export async function runAgent(agent, prompt, onEvent) {
+export async function runAgent(agent, prompt, onEvent, signal) {
   const res = await fetch(`/api/agent/${agent}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ prompt }),
+    signal,
   });
   if (!res.ok || !res.body) {
     throw new Error(`Agent API returned ${res.status} ${res.statusText}.`);
@@ -25,7 +30,14 @@ export async function runAgent(agent, prompt, onEvent) {
   let buffer = "";
   let done = null;
 
+  // An abort mid-stream must stop the reader too, or it keeps resolving reads
+  // against a dead connection.
+  const onAbort = () => reader.cancel().catch(() => {});
+  signal?.addEventListener("abort", onAbort, { once: true });
+
+  try {
   for (;;) {
+    if (signal?.aborted) throw new DOMException("Run aborted", "AbortError");
     const { value, done: streamDone } = await reader.read();
     if (streamDone) break;
     buffer += decoder.decode(value, { stream: true });
@@ -49,8 +61,14 @@ export async function runAgent(agent, prompt, onEvent) {
     }
   }
 
-  if (!done) throw new Error(`${agent} stream ended without a result.`);
+  if (!done) {
+    if (signal?.aborted) throw new DOMException("Run aborted", "AbortError");
+    throw new Error(`${agent} stream ended without a result.`);
+  }
   return done.result;
+  } finally {
+    signal?.removeEventListener("abort", onAbort);
+  }
 }
 
 /** Is the agent API configured with a key? */

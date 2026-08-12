@@ -67,7 +67,7 @@ export function scribePrompt(ex, rows, humanDecision) {
 
   return `${caseFile(ex, rows)}
 
-Investigator finding: ${pb.finding}
+Investigator headline: ${pb.headline}\nInvestigator key points:\n${(pb.keyPoints || []).map((k) => `  - ${k}`).join("\n") || "  (none)"}\nInvestigator detail: ${pb.finding}
 Investigator proposed action: ${pb.proposed}
 Checker verdict: ${checker.raw || "n/a"} — ${checker.note || "n/a"}${checker.clauses?.length ? ` (policy ${checker.clauses.join(", ")})` : ""}
 Checker's own arithmetic re-check: ${checker.recheck || "n/a"}

@@ -1,15 +1,884 @@
 {
   "_comment": "Synthetic SWIFT message archive. One entry per wire reference, listing every MT103 actually transmitted for that reference. If the list has one entry, the bank instructed the payment exactly once.",
-  "WIR-88231": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10001", "sent_at": "2026-08-10T09:14:25Z", "amount": 45200.00 }],
-  "WIR-88232": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10002", "sent_at": "2026-08-10T09:15:06Z", "amount": 18750.00 }],
-  "WIR-88233": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10003", "sent_at": "2026-08-10T10:02:50Z", "amount": 12450.00 }],
-  "WIR-88234": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10004", "sent_at": "2026-08-10T10:31:15Z", "amount": 7420.00 }],
-  "WIR-88235": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10005", "sent_at": "2026-08-10T11:08:58Z", "amount": 8300.00, "note": "This is the only message transmitted for WIR-88235. No repeat, no re-transmission, no cancellation-and-reissue." }],
-  "WIR-88236": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10006", "sent_at": "2026-08-10T11:44:33Z", "amount": 60000.00 }],
-  "WIR-88237": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10007", "sent_at": "2026-08-10T15:42:11Z", "amount": 27500.00 }],
-  "WIR-88238": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10008", "sent_at": "2026-08-10T12:00:22Z", "amount": 33800.00 }],
-  "WIR-88239": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10009", "sent_at": "2026-08-10T12:31:43Z", "amount": 2000.00 }],
-  "WIR-88240": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10010", "sent_at": "2026-08-10T12:32:05Z", "amount": 3500.00 }],
-  "WIR-88241": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10011", "sent_at": "2026-08-10T13:11:01Z", "amount": 19100.00 }],
-  "WIR-88242": [{ "message_type": "MT103", "uetr": "b1f4e2a0-1c33-4b8e-9a51-4d2c77e10012", "sent_at": "2026-08-10T13:12:47Z", "amount": 9600.00 }]
+  "WIR-88231": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000001",
+      "sent_at": "2026-08-10T10:45:15Z",
+      "amount": 118040.43
+    }
+  ],
+  "WIR-88232": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000002",
+      "sent_at": "2026-08-10T13:02:12Z",
+      "amount": 45978.78
+    }
+  ],
+  "WIR-88233": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000003",
+      "sent_at": "2026-08-10T11:37:54Z",
+      "amount": 4898.72
+    }
+  ],
+  "WIR-88234": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000004",
+      "sent_at": "2026-08-10T14:59:20Z",
+      "amount": 47443.52
+    }
+  ],
+  "WIR-88235": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000005",
+      "sent_at": "2026-08-10T09:58:14Z",
+      "amount": 6783.19
+    }
+  ],
+  "WIR-88236": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000006",
+      "sent_at": "2026-08-10T14:33:47Z",
+      "amount": 135225.5
+    }
+  ],
+  "WIR-88237": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000007",
+      "sent_at": "2026-08-10T13:45:51Z",
+      "amount": 69274.58
+    }
+  ],
+  "WIR-88238": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000008",
+      "sent_at": "2026-08-10T12:07:04Z",
+      "amount": 143044.38
+    }
+  ],
+  "WIR-88239": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000009",
+      "sent_at": "2026-08-10T11:35:44Z",
+      "amount": 127210.4
+    }
+  ],
+  "WIR-88240": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000010",
+      "sent_at": "2026-08-10T11:37:09Z",
+      "amount": 94230.38
+    }
+  ],
+  "WIR-88241": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000011",
+      "sent_at": "2026-08-10T15:47:06Z",
+      "amount": 30150.99
+    }
+  ],
+  "WIR-88242": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000012",
+      "sent_at": "2026-08-10T10:47:28Z",
+      "amount": 76584.77
+    }
+  ],
+  "WIR-88243": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000013",
+      "sent_at": "2026-08-10T15:24:53Z",
+      "amount": 118106.54
+    }
+  ],
+  "WIR-88244": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000014",
+      "sent_at": "2026-08-10T14:09:03Z",
+      "amount": 67385.42
+    }
+  ],
+  "WIR-88245": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000015",
+      "sent_at": "2026-08-10T10:01:07Z",
+      "amount": 114801.57
+    }
+  ],
+  "WIR-88246": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000016",
+      "sent_at": "2026-08-10T11:45:56Z",
+      "amount": 68710.66
+    }
+  ],
+  "WIR-88247": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000017",
+      "sent_at": "2026-08-10T10:45:31Z",
+      "amount": 131680.3
+    }
+  ],
+  "WIR-88248": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000018",
+      "sent_at": "2026-08-10T15:36:36Z",
+      "amount": 66990.12
+    }
+  ],
+  "WIR-88249": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000019",
+      "sent_at": "2026-08-10T10:37:12Z",
+      "amount": 96711.64
+    }
+  ],
+  "WIR-88250": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000020",
+      "sent_at": "2026-08-10T09:16:35Z",
+      "amount": 115782.75
+    }
+  ],
+  "WIR-88251": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000021",
+      "sent_at": "2026-08-10T12:57:15Z",
+      "amount": 142723.91
+    }
+  ],
+  "WIR-88252": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000022",
+      "sent_at": "2026-08-10T12:07:51Z",
+      "amount": 106756.73
+    }
+  ],
+  "WIR-88253": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000023",
+      "sent_at": "2026-08-10T13:56:37Z",
+      "amount": 115750.43
+    }
+  ],
+  "WIR-88254": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000024",
+      "sent_at": "2026-08-10T12:01:14Z",
+      "amount": 44904.6
+    }
+  ],
+  "WIR-88255": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000025",
+      "sent_at": "2026-08-10T15:37:55Z",
+      "amount": 12450
+    }
+  ],
+  "WIR-88256": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000026",
+      "sent_at": "2026-08-10T14:05:57Z",
+      "amount": 6299.1
+    }
+  ],
+  "WIR-88257": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000027",
+      "sent_at": "2026-08-10T09:24:29Z",
+      "amount": 102204.74
+    }
+  ],
+  "WIR-88258": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000028",
+      "sent_at": "2026-08-10T14:59:28Z",
+      "amount": 60148.99
+    }
+  ],
+  "WIR-88259": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000029",
+      "sent_at": "2026-08-10T13:44:18Z",
+      "amount": 92098.82
+    }
+  ],
+  "WIR-88260": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000030",
+      "sent_at": "2026-08-10T13:08:01Z",
+      "amount": 60930.87
+    }
+  ],
+  "WIR-88261": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000031",
+      "sent_at": "2026-08-10T11:29:50Z",
+      "amount": 99744.52
+    }
+  ],
+  "WIR-88262": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000032",
+      "sent_at": "2026-08-10T13:19:07Z",
+      "amount": 125157.02
+    }
+  ],
+  "WIR-88263": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000033",
+      "sent_at": "2026-08-10T11:12:07Z",
+      "amount": 142923.78
+    }
+  ],
+  "WIR-88264": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000034",
+      "sent_at": "2026-08-10T13:41:31Z",
+      "amount": 90857.42
+    }
+  ],
+  "WIR-88265": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000035",
+      "sent_at": "2026-08-10T13:34:26Z",
+      "amount": 20400.34
+    }
+  ],
+  "WIR-88266": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000036",
+      "sent_at": "2026-08-10T12:25:00Z",
+      "amount": 63273.27
+    }
+  ],
+  "WIR-88267": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000037",
+      "sent_at": "2026-08-10T10:38:29Z",
+      "amount": 37521.89
+    }
+  ],
+  "WIR-88268": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000038",
+      "sent_at": "2026-08-10T13:40:17Z",
+      "amount": 135265.54
+    }
+  ],
+  "WIR-88269": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000039",
+      "sent_at": "2026-08-10T09:51:01Z",
+      "amount": 72394.62
+    }
+  ],
+  "WIR-88270": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000040",
+      "sent_at": "2026-08-10T14:35:32Z",
+      "amount": 111901.26
+    }
+  ],
+  "WIR-88271": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000041",
+      "sent_at": "2026-08-10T09:24:12Z",
+      "amount": 29598.43
+    }
+  ],
+  "WIR-88272": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000042",
+      "sent_at": "2026-08-10T11:19:50Z",
+      "amount": 40153.72
+    }
+  ],
+  "WIR-88273": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000043",
+      "sent_at": "2026-08-10T14:35:01Z",
+      "amount": 8300,
+      "note": "This is the only message transmitted for this reference. No repeat, no re-transmission, no cancellation-and-reissue."
+    }
+  ],
+  "WIR-88274": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000044",
+      "sent_at": "2026-08-10T11:09:01Z",
+      "amount": 109801.57
+    }
+  ],
+  "WIR-88275": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000045",
+      "sent_at": "2026-08-10T15:01:18Z",
+      "amount": 50521.99
+    }
+  ],
+  "WIR-88276": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000046",
+      "sent_at": "2026-08-10T15:02:54Z",
+      "amount": 149580.41
+    }
+  ],
+  "WIR-88277": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000047",
+      "sent_at": "2026-08-10T14:47:46Z",
+      "amount": 38077.74
+    }
+  ],
+  "WIR-88278": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000048",
+      "sent_at": "2026-08-10T10:58:27Z",
+      "amount": 39748.23
+    }
+  ],
+  "WIR-88279": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000049",
+      "sent_at": "2026-08-10T15:17:04Z",
+      "amount": 145903.37
+    }
+  ],
+  "WIR-88280": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000050",
+      "sent_at": "2026-08-10T14:22:12Z",
+      "amount": 141436.97
+    }
+  ],
+  "WIR-88281": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000051",
+      "sent_at": "2026-08-10T10:36:40Z",
+      "amount": 26270.53
+    }
+  ],
+  "WIR-88282": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000052",
+      "sent_at": "2026-08-10T09:39:35Z",
+      "amount": 13968.01
+    }
+  ],
+  "WIR-88283": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000053",
+      "sent_at": "2026-08-10T13:07:33Z",
+      "amount": 93031.74
+    }
+  ],
+  "WIR-88284": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000054",
+      "sent_at": "2026-08-10T09:22:37Z",
+      "amount": 48384.1
+    }
+  ],
+  "WIR-88285": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000055",
+      "sent_at": "2026-08-10T09:09:30Z",
+      "amount": 127202.28
+    }
+  ],
+  "WIR-88286": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000056",
+      "sent_at": "2026-08-10T15:19:52Z",
+      "amount": 118757.72
+    }
+  ],
+  "WIR-88287": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000057",
+      "sent_at": "2026-08-10T10:46:14Z",
+      "amount": 46699.29
+    }
+  ],
+  "WIR-88288": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000058",
+      "sent_at": "2026-08-10T11:37:33Z",
+      "amount": 132909.05
+    }
+  ],
+  "WIR-88289": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000059",
+      "sent_at": "2026-08-10T10:40:33Z",
+      "amount": 83953.48
+    }
+  ],
+  "WIR-88290": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000060",
+      "sent_at": "2026-08-10T09:47:14Z",
+      "amount": 114150.79
+    }
+  ],
+  "WIR-88291": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000061",
+      "sent_at": "2026-08-10T09:53:33Z",
+      "amount": 146187.93
+    }
+  ],
+  "WIR-88292": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000062",
+      "sent_at": "2026-08-10T09:10:41Z",
+      "amount": 76253.37
+    }
+  ],
+  "WIR-88293": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000063",
+      "sent_at": "2026-08-10T09:55:21Z",
+      "amount": 76834.05
+    }
+  ],
+  "WIR-88294": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000064",
+      "sent_at": "2026-08-10T14:14:27Z",
+      "amount": 58807.63
+    }
+  ],
+  "WIR-88295": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000065",
+      "sent_at": "2026-08-10T17:42:51Z",
+      "amount": 27500
+    }
+  ],
+  "WIR-88296": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000066",
+      "sent_at": "2026-08-10T09:53:43Z",
+      "amount": 143895.81
+    }
+  ],
+  "WIR-88297": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000067",
+      "sent_at": "2026-08-10T14:57:48Z",
+      "amount": 85730.08
+    }
+  ],
+  "WIR-88298": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000068",
+      "sent_at": "2026-08-10T13:54:56Z",
+      "amount": 128383.13
+    }
+  ],
+  "WIR-88299": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000069",
+      "sent_at": "2026-08-10T10:46:48Z",
+      "amount": 142981.63
+    }
+  ],
+  "WIR-88300": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000070",
+      "sent_at": "2026-08-10T12:20:31Z",
+      "amount": 43575.1
+    }
+  ],
+  "WIR-88301": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000071",
+      "sent_at": "2026-08-10T10:44:02Z",
+      "amount": 142013.8
+    }
+  ],
+  "WIR-88302": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000072",
+      "sent_at": "2026-08-10T12:39:10Z",
+      "amount": 106733.21
+    }
+  ],
+  "WIR-88303": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000073",
+      "sent_at": "2026-08-10T11:35:21Z",
+      "amount": 94398.79
+    }
+  ],
+  "WIR-88304": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000074",
+      "sent_at": "2026-08-10T15:08:57Z",
+      "amount": 95461.52
+    }
+  ],
+  "WIR-88305": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000075",
+      "sent_at": "2026-08-10T09:43:26Z",
+      "amount": 137231.98
+    }
+  ],
+  "WIR-88306": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000076",
+      "sent_at": "2026-08-10T09:27:20Z",
+      "amount": 105505.46
+    }
+  ],
+  "WIR-88307": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000077",
+      "sent_at": "2026-08-10T09:53:12Z",
+      "amount": 24410.88
+    }
+  ],
+  "WIR-88308": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000078",
+      "sent_at": "2026-08-10T11:54:21Z",
+      "amount": 100191.75
+    }
+  ],
+  "WIR-88309": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000079",
+      "sent_at": "2026-08-10T10:23:59Z",
+      "amount": 139832.03
+    }
+  ],
+  "WIR-88310": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000080",
+      "sent_at": "2026-08-10T09:14:04Z",
+      "amount": 149886.63
+    }
+  ],
+  "WIR-88311": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000081",
+      "sent_at": "2026-08-10T10:13:16Z",
+      "amount": 117862.34
+    }
+  ],
+  "WIR-88312": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000082",
+      "sent_at": "2026-08-10T12:00:55Z",
+      "amount": 95033.61
+    }
+  ],
+  "WIR-88313": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000083",
+      "sent_at": "2026-08-10T15:07:12Z",
+      "amount": 25665.37
+    }
+  ],
+  "WIR-88314": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000084",
+      "sent_at": "2026-08-10T14:16:49Z",
+      "amount": 59133.7
+    }
+  ],
+  "WIR-88315": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000085",
+      "sent_at": "2026-08-10T11:03:17Z",
+      "amount": 82513.23
+    }
+  ],
+  "WIR-88316": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000086",
+      "sent_at": "2026-08-10T09:48:10Z",
+      "amount": 84633.66
+    }
+  ],
+  "WIR-88317": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000087",
+      "sent_at": "2026-08-10T09:46:59Z",
+      "amount": 14601.98
+    }
+  ],
+  "WIR-88318": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000088",
+      "sent_at": "2026-08-10T15:44:11Z",
+      "amount": 73219.57
+    }
+  ],
+  "WIR-88319": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000089",
+      "sent_at": "2026-08-10T14:07:28Z",
+      "amount": 65535.55
+    }
+  ],
+  "WIR-88320": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000090",
+      "sent_at": "2026-08-10T11:48:07Z",
+      "amount": 138395.97
+    }
+  ],
+  "WIR-88321": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000091",
+      "sent_at": "2026-08-10T12:09:38Z",
+      "amount": 2000
+    }
+  ],
+  "WIR-88322": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000092",
+      "sent_at": "2026-08-10T12:16:28Z",
+      "amount": 3500
+    }
+  ],
+  "WIR-88323": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000093",
+      "sent_at": "2026-08-10T15:22:41Z",
+      "amount": 108584.57
+    }
+  ],
+  "WIR-88324": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000094",
+      "sent_at": "2026-08-10T11:51:07Z",
+      "amount": 118355.86
+    }
+  ],
+  "WIR-88325": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000095",
+      "sent_at": "2026-08-10T11:11:54Z",
+      "amount": 16727.61
+    }
+  ],
+  "WIR-88326": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000096",
+      "sent_at": "2026-08-10T12:02:36Z",
+      "amount": 113815.68
+    }
+  ],
+  "WIR-88327": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000097",
+      "sent_at": "2026-08-10T15:30:40Z",
+      "amount": 78304.42
+    }
+  ],
+  "WIR-88328": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000098",
+      "sent_at": "2026-08-10T13:49:06Z",
+      "amount": 104799.77
+    }
+  ],
+  "WIR-88329": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000099",
+      "sent_at": "2026-08-10T09:02:13Z",
+      "amount": 129662.76
+    }
+  ],
+  "WIR-88330": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000100",
+      "sent_at": "2026-08-10T12:47:25Z",
+      "amount": 129814.46
+    }
+  ],
+  "WIR-88331": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000101",
+      "sent_at": "2026-08-10T11:09:00Z",
+      "amount": 89374.48
+    }
+  ],
+  "WIR-88332": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000102",
+      "sent_at": "2026-08-10T09:54:43Z",
+      "amount": 19704.21
+    }
+  ],
+  "WIR-88333": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000103",
+      "sent_at": "2026-08-10T12:09:11Z",
+      "amount": 90606.8
+    }
+  ],
+  "WIR-88334": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000104",
+      "sent_at": "2026-08-10T15:09:20Z",
+      "amount": 98874.43
+    }
+  ],
+  "WIR-88335": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000105",
+      "sent_at": "2026-08-10T12:06:31Z",
+      "amount": 126644.59
+    }
+  ],
+  "WIR-88336": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000106",
+      "sent_at": "2026-08-10T10:34:49Z",
+      "amount": 103565.96
+    }
+  ],
+  "WIR-88337": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000107",
+      "sent_at": "2026-08-10T10:14:39Z",
+      "amount": 107591.16
+    }
+  ],
+  "WIR-88338": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000108",
+      "sent_at": "2026-08-10T10:16:44Z",
+      "amount": 108429.83
+    }
+  ],
+  "WIR-88339": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000109",
+      "sent_at": "2026-08-10T12:43:24Z",
+      "amount": 139780.42
+    }
+  ],
+  "WIR-88340": [
+    {
+      "message_type": "MT103",
+      "uetr": "b1f4e2a0-1c33-4b8e-9a51-000000000110",
+      "sent_at": "2026-08-10T13:32:12Z",
+      "amount": 38203.08
+    }
+  ]
 }

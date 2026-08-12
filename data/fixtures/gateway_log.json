@@ -1,16 +1,779 @@
 {
   "_comment": "Synthetic payment-gateway release log. Local time is CET. The correspondent's same-day processing cutoff is 17:00 CET.",
-  "_cutoff": { "correspondent_same_day_cutoff_local": "17:00", "timezone": "CET", "value_date_rule": "Instructions released after cutoff are processed on the next business day." },
-  "WIR-88231": { "reference": "WIR-88231", "released_at_local": "2026-08-10T09:14:22", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88232": { "reference": "WIR-88232", "released_at_local": "2026-08-10T09:15:03", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88233": { "reference": "WIR-88233", "released_at_local": "2026-08-10T10:02:47", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88234": { "reference": "WIR-88234", "released_at_local": "2026-08-10T10:31:12", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88235": { "reference": "WIR-88235", "released_at_local": "2026-08-10T11:08:55", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88236": { "reference": "WIR-88236", "released_at_local": "2026-08-10T11:44:30", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88237": { "reference": "WIR-88237", "released_at_local": "2026-08-10T17:42:08", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": false, "note": "Released 42 minutes after the correspondent's 17:00 CET same-day cutoff." },
-  "WIR-88238": { "reference": "WIR-88238", "released_at_local": "2026-08-10T12:00:19", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88239": { "reference": "WIR-88239", "released_at_local": "2026-08-10T12:31:40", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88240": { "reference": "WIR-88240", "released_at_local": "2026-08-10T12:32:02", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88241": { "reference": "WIR-88241", "released_at_local": "2026-08-10T13:10:58", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true },
-  "WIR-88242": { "reference": "WIR-88242", "released_at_local": "2026-08-10T13:12:44", "channel": "SWIFT", "status": "ACKNOWLEDGED", "before_cutoff": true }
+  "_cutoff": {
+    "correspondent_same_day_cutoff_local": "17:00",
+    "timezone": "CET",
+    "value_date_rule": "Instructions released after cutoff are processed on the next business day."
+  },
+  "WIR-88231": {
+    "reference": "WIR-88231",
+    "released_at_local": "2026-08-10T10:45:45",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88232": {
+    "reference": "WIR-88232",
+    "released_at_local": "2026-08-10T13:02:55",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88233": {
+    "reference": "WIR-88233",
+    "released_at_local": "2026-08-10T11:37:29",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88234": {
+    "reference": "WIR-88234",
+    "released_at_local": "2026-08-10T14:59:50",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88235": {
+    "reference": "WIR-88235",
+    "released_at_local": "2026-08-10T09:58:07",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88236": {
+    "reference": "WIR-88236",
+    "released_at_local": "2026-08-10T14:33:51",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88237": {
+    "reference": "WIR-88237",
+    "released_at_local": "2026-08-10T13:45:34",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88238": {
+    "reference": "WIR-88238",
+    "released_at_local": "2026-08-10T12:07:54",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88239": {
+    "reference": "WIR-88239",
+    "released_at_local": "2026-08-10T11:35:26",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88240": {
+    "reference": "WIR-88240",
+    "released_at_local": "2026-08-10T11:37:03",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88241": {
+    "reference": "WIR-88241",
+    "released_at_local": "2026-08-10T15:47:15",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88242": {
+    "reference": "WIR-88242",
+    "released_at_local": "2026-08-10T10:47:43",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88243": {
+    "reference": "WIR-88243",
+    "released_at_local": "2026-08-10T15:24:14",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88244": {
+    "reference": "WIR-88244",
+    "released_at_local": "2026-08-10T14:09:58",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88245": {
+    "reference": "WIR-88245",
+    "released_at_local": "2026-08-10T10:01:36",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88246": {
+    "reference": "WIR-88246",
+    "released_at_local": "2026-08-10T11:45:31",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88247": {
+    "reference": "WIR-88247",
+    "released_at_local": "2026-08-10T10:45:43",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88248": {
+    "reference": "WIR-88248",
+    "released_at_local": "2026-08-10T15:36:47",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88249": {
+    "reference": "WIR-88249",
+    "released_at_local": "2026-08-10T10:37:25",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88250": {
+    "reference": "WIR-88250",
+    "released_at_local": "2026-08-10T09:16:30",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88251": {
+    "reference": "WIR-88251",
+    "released_at_local": "2026-08-10T12:57:25",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88252": {
+    "reference": "WIR-88252",
+    "released_at_local": "2026-08-10T12:07:07",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88253": {
+    "reference": "WIR-88253",
+    "released_at_local": "2026-08-10T13:56:32",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88254": {
+    "reference": "WIR-88254",
+    "released_at_local": "2026-08-10T12:01:48",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88255": {
+    "reference": "WIR-88255",
+    "released_at_local": "2026-08-10T15:37:16",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88256": {
+    "reference": "WIR-88256",
+    "released_at_local": "2026-08-10T14:05:00",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88257": {
+    "reference": "WIR-88257",
+    "released_at_local": "2026-08-10T09:24:07",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88258": {
+    "reference": "WIR-88258",
+    "released_at_local": "2026-08-10T14:59:52",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88259": {
+    "reference": "WIR-88259",
+    "released_at_local": "2026-08-10T13:44:51",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88260": {
+    "reference": "WIR-88260",
+    "released_at_local": "2026-08-10T13:08:20",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88261": {
+    "reference": "WIR-88261",
+    "released_at_local": "2026-08-10T11:29:07",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88262": {
+    "reference": "WIR-88262",
+    "released_at_local": "2026-08-10T13:19:27",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88263": {
+    "reference": "WIR-88263",
+    "released_at_local": "2026-08-10T11:12:39",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88264": {
+    "reference": "WIR-88264",
+    "released_at_local": "2026-08-10T13:41:58",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88265": {
+    "reference": "WIR-88265",
+    "released_at_local": "2026-08-10T13:34:59",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88266": {
+    "reference": "WIR-88266",
+    "released_at_local": "2026-08-10T12:25:50",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88267": {
+    "reference": "WIR-88267",
+    "released_at_local": "2026-08-10T10:38:46",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88268": {
+    "reference": "WIR-88268",
+    "released_at_local": "2026-08-10T13:40:37",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88269": {
+    "reference": "WIR-88269",
+    "released_at_local": "2026-08-10T09:51:24",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88270": {
+    "reference": "WIR-88270",
+    "released_at_local": "2026-08-10T14:35:03",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88271": {
+    "reference": "WIR-88271",
+    "released_at_local": "2026-08-10T09:24:35",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88272": {
+    "reference": "WIR-88272",
+    "released_at_local": "2026-08-10T11:19:46",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88273": {
+    "reference": "WIR-88273",
+    "released_at_local": "2026-08-10T14:35:00",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88274": {
+    "reference": "WIR-88274",
+    "released_at_local": "2026-08-10T11:09:02",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88275": {
+    "reference": "WIR-88275",
+    "released_at_local": "2026-08-10T15:01:06",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88276": {
+    "reference": "WIR-88276",
+    "released_at_local": "2026-08-10T15:02:48",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88277": {
+    "reference": "WIR-88277",
+    "released_at_local": "2026-08-10T14:47:33",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88278": {
+    "reference": "WIR-88278",
+    "released_at_local": "2026-08-10T10:58:53",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88279": {
+    "reference": "WIR-88279",
+    "released_at_local": "2026-08-10T15:17:14",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88280": {
+    "reference": "WIR-88280",
+    "released_at_local": "2026-08-10T14:22:01",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88281": {
+    "reference": "WIR-88281",
+    "released_at_local": "2026-08-10T10:36:19",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88282": {
+    "reference": "WIR-88282",
+    "released_at_local": "2026-08-10T09:39:09",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88283": {
+    "reference": "WIR-88283",
+    "released_at_local": "2026-08-10T13:07:29",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88284": {
+    "reference": "WIR-88284",
+    "released_at_local": "2026-08-10T09:22:39",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88285": {
+    "reference": "WIR-88285",
+    "released_at_local": "2026-08-10T09:09:25",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88286": {
+    "reference": "WIR-88286",
+    "released_at_local": "2026-08-10T15:19:38",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88287": {
+    "reference": "WIR-88287",
+    "released_at_local": "2026-08-10T10:46:28",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88288": {
+    "reference": "WIR-88288",
+    "released_at_local": "2026-08-10T11:37:34",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88289": {
+    "reference": "WIR-88289",
+    "released_at_local": "2026-08-10T10:40:00",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88290": {
+    "reference": "WIR-88290",
+    "released_at_local": "2026-08-10T09:47:42",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88291": {
+    "reference": "WIR-88291",
+    "released_at_local": "2026-08-10T09:53:06",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88292": {
+    "reference": "WIR-88292",
+    "released_at_local": "2026-08-10T09:10:06",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88293": {
+    "reference": "WIR-88293",
+    "released_at_local": "2026-08-10T09:55:07",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88294": {
+    "reference": "WIR-88294",
+    "released_at_local": "2026-08-10T14:14:27",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88295": {
+    "reference": "WIR-88295",
+    "released_at_local": "2026-08-10T17:42:58",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": false,
+    "note": "Released 42 minutes after the correspondent's 17:00 CET same-day cutoff."
+  },
+  "WIR-88296": {
+    "reference": "WIR-88296",
+    "released_at_local": "2026-08-10T09:53:49",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88297": {
+    "reference": "WIR-88297",
+    "released_at_local": "2026-08-10T14:57:09",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88298": {
+    "reference": "WIR-88298",
+    "released_at_local": "2026-08-10T13:54:46",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88299": {
+    "reference": "WIR-88299",
+    "released_at_local": "2026-08-10T10:46:12",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88300": {
+    "reference": "WIR-88300",
+    "released_at_local": "2026-08-10T12:20:48",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88301": {
+    "reference": "WIR-88301",
+    "released_at_local": "2026-08-10T10:44:34",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88302": {
+    "reference": "WIR-88302",
+    "released_at_local": "2026-08-10T12:39:31",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88303": {
+    "reference": "WIR-88303",
+    "released_at_local": "2026-08-10T11:35:43",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88304": {
+    "reference": "WIR-88304",
+    "released_at_local": "2026-08-10T15:08:21",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88305": {
+    "reference": "WIR-88305",
+    "released_at_local": "2026-08-10T09:43:13",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88306": {
+    "reference": "WIR-88306",
+    "released_at_local": "2026-08-10T09:27:27",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88307": {
+    "reference": "WIR-88307",
+    "released_at_local": "2026-08-10T09:53:29",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88308": {
+    "reference": "WIR-88308",
+    "released_at_local": "2026-08-10T11:54:28",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88309": {
+    "reference": "WIR-88309",
+    "released_at_local": "2026-08-10T10:23:40",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88310": {
+    "reference": "WIR-88310",
+    "released_at_local": "2026-08-10T09:14:46",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88311": {
+    "reference": "WIR-88311",
+    "released_at_local": "2026-08-10T10:13:41",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88312": {
+    "reference": "WIR-88312",
+    "released_at_local": "2026-08-10T12:00:29",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88313": {
+    "reference": "WIR-88313",
+    "released_at_local": "2026-08-10T15:07:01",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88314": {
+    "reference": "WIR-88314",
+    "released_at_local": "2026-08-10T14:16:49",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88315": {
+    "reference": "WIR-88315",
+    "released_at_local": "2026-08-10T11:03:12",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88316": {
+    "reference": "WIR-88316",
+    "released_at_local": "2026-08-10T09:48:53",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88317": {
+    "reference": "WIR-88317",
+    "released_at_local": "2026-08-10T09:46:22",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88318": {
+    "reference": "WIR-88318",
+    "released_at_local": "2026-08-10T15:44:51",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88319": {
+    "reference": "WIR-88319",
+    "released_at_local": "2026-08-10T14:07:23",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88320": {
+    "reference": "WIR-88320",
+    "released_at_local": "2026-08-10T11:48:37",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88321": {
+    "reference": "WIR-88321",
+    "released_at_local": "2026-08-10T12:09:38",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88322": {
+    "reference": "WIR-88322",
+    "released_at_local": "2026-08-10T12:16:01",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88323": {
+    "reference": "WIR-88323",
+    "released_at_local": "2026-08-10T15:22:22",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88324": {
+    "reference": "WIR-88324",
+    "released_at_local": "2026-08-10T11:51:05",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88325": {
+    "reference": "WIR-88325",
+    "released_at_local": "2026-08-10T11:11:51",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88326": {
+    "reference": "WIR-88326",
+    "released_at_local": "2026-08-10T12:02:43",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88327": {
+    "reference": "WIR-88327",
+    "released_at_local": "2026-08-10T15:30:59",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88328": {
+    "reference": "WIR-88328",
+    "released_at_local": "2026-08-10T13:49:08",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88329": {
+    "reference": "WIR-88329",
+    "released_at_local": "2026-08-10T09:02:20",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88330": {
+    "reference": "WIR-88330",
+    "released_at_local": "2026-08-10T12:47:19",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88331": {
+    "reference": "WIR-88331",
+    "released_at_local": "2026-08-10T11:09:50",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88332": {
+    "reference": "WIR-88332",
+    "released_at_local": "2026-08-10T09:54:10",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88333": {
+    "reference": "WIR-88333",
+    "released_at_local": "2026-08-10T12:09:56",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88334": {
+    "reference": "WIR-88334",
+    "released_at_local": "2026-08-10T15:09:33",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88335": {
+    "reference": "WIR-88335",
+    "released_at_local": "2026-08-10T12:06:23",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88336": {
+    "reference": "WIR-88336",
+    "released_at_local": "2026-08-10T10:34:57",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88337": {
+    "reference": "WIR-88337",
+    "released_at_local": "2026-08-10T10:14:34",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88338": {
+    "reference": "WIR-88338",
+    "released_at_local": "2026-08-10T10:16:42",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88339": {
+    "reference": "WIR-88339",
+    "released_at_local": "2026-08-10T12:43:31",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  },
+  "WIR-88340": {
+    "reference": "WIR-88340",
+    "released_at_local": "2026-08-10T13:32:49",
+    "channel": "SWIFT",
+    "status": "ACKNOWLEDGED",
+    "before_cutoff": true
+  }
 }

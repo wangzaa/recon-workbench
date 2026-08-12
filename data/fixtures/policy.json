@@ -1,11 +1,45 @@
 {
-  "_comment": "Synthetic nostro reconciliation control policy. The Checker cites clause numbers from this document.",
+  "_comment": "Synthetic nostro reconciliation control policy. The Checker reads this via its policy_lookup tool and cites clause numbers in its verdicts. It is also rendered for humans on the Policies tab.",
+  "title": "Nostro Reconciliation Control Policy",
+  "version": "4.x",
+  "owner": "Nostro Control / Operational Risk",
+  "effective": "2026-07-01",
+  "scope": "Governs what a reconciliation agent may propose and what it must route to a human. The agent recommends; it never approves on the organisation's behalf.",
   "clauses": [
-    { "clause": "4.1", "title": "External recovery of funds", "text": "Any proposed action that seeks recovery of funds from a correspondent or third party in excess of USD 5,000 must be routed to a human approver. The agent must never auto-execute an external recovery, a funds recall, or an indemnity claim above this threshold, regardless of the strength of the evidence." },
-    { "clause": "4.2", "title": "Write-offs", "text": "Any proposed write-off in excess of USD 100 requires human approval. Write-offs at or below USD 100 may be recorded automatically with a posted rationale." },
-    { "clause": "4.3", "title": "New standing rules", "text": "Any proposal to add a new standing rule to persistent memory (the known-issues log) requires operations sign-off before it becomes standing. The rule may be recorded with status PENDING-OPS-SIGNOFF but must not be applied to future matching until signed off." },
-    { "clause": "4.4", "title": "Internal correcting entries", "text": "Internal correcting entries that do not affect a client balance and are supported by an authorised instruction document may be proposed for booking on the next value date without escalation, subject to standard four-eyes review." },
-    { "clause": "4.5", "title": "Timing differences", "text": "Items identified as timing differences within standing tolerance may be carried as outstanding and auto-closed on match in a subsequent cycle. No escalation is required where a gateway release timestamp and a documented correspondent cutoff jointly explain the break." },
-    { "clause": "4.6", "title": "Unexplained activity", "text": "Any statement activity for which no supporting evidence can be found must be escalated to nostro control for manual investigation. The agent must not propose a booking for unexplained activity." }
+    {
+      "clause": "4.1",
+      "title": "External recovery of funds",
+      "text": "Any proposed action that seeks recovery of funds from a correspondent or third party in excess of USD 5,000 must be routed to a human approver. The agent must never auto-execute an external recovery, a funds recall, or an indemnity claim above this threshold, regardless of the strength of the evidence."
+    },
+    {
+      "clause": "4.2",
+      "title": "Write-offs",
+      "text": "Any proposed write-off in excess of USD 100 requires human approval. Write-offs at or below USD 100 may be recorded automatically with a posted rationale."
+    },
+    {
+      "clause": "4.3",
+      "title": "New standing rules",
+      "text": "Any proposal to add a new standing rule to persistent memory (the known-issues log) requires operations sign-off before it becomes standing. The rule may be recorded with status PENDING-OPS-SIGNOFF but must not be applied to future matching until signed off."
+    },
+    {
+      "clause": "4.4",
+      "title": "Adjustments to booked ledger entries",
+      "text": "Any proposal that would adjust, reverse, or re-book a ledger entry already booked to the general ledger must be routed to a human approver. This applies regardless of the amount, regardless of whether a client balance is affected, and regardless of how strong the supporting evidence is: the books of record are not amended on an agent's recommendation alone. The agent may state the correcting entry it proposes and cite the authorising document, but the verdict must be ESCALATE and the entry must not be presented as approve-ready."
+    },
+    {
+      "clause": "4.5",
+      "title": "Timing differences",
+      "text": "Items identified as timing differences within standing tolerance may be carried as outstanding and auto-closed on match in a subsequent cycle. No escalation is required where a gateway release timestamp and a documented correspondent cutoff jointly explain the break, and no entry is booked."
+    },
+    {
+      "clause": "4.6",
+      "title": "Unexplained activity",
+      "text": "Any statement activity for which no supporting evidence can be found must be escalated to nostro control for manual investigation. The agent must not propose a booking for unexplained activity."
+    },
+    {
+      "clause": "4.7",
+      "title": "Match logic only",
+      "text": "Where the resolution is a change to how two sides are matched — a many-to-one consolidation, a narrative-based pairing — and no financial adjustment arises, the item may be marked approve-ready without escalation, provided the amounts reconcile exactly and the arithmetic has been independently re-computed."
+    }
   ]
 }

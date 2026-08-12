@@ -1,14 +1,12 @@
----
-name: matcher
-type: deterministic-code
-entry: src/engine/matcher.js
-description: Deterministic reconciliation engine. Runs first on every start-of-day cycle. Matches internal ledger entries against correspondent MT940 statement lines and raises exception groups for everything it cannot resolve by rule. Never guesses — anything ambiguous is an exception.
----
+# Matcher — `matcher.js`
 
-# Matcher (deterministic code)
+Specification for the deterministic reconciliation engine. This is documentation
+of code, not an agent prompt: nothing loads this file at runtime. The three real
+agents' specs live in `agents/` and are read verbatim as their system prompts.
 
 ## Role
-The Matcher is NOT an LLM. It is plain, auditable code (see `entry`). It exists because
+The Matcher is NOT an LLM. It is plain, auditable code (`src/engine/matcher.js`).
+It exists because
 exact matching, tolerance matching, and arithmetic are jobs for deterministic logic —
 fast, cheap, repeatable, and explainable line-by-line to an auditor.
 
